@@ -1,4 +1,4 @@
-# Code Sensei - Complete Documentation
+# Code Master
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
@@ -832,3 +832,4 @@ Future enhancements planned:
 **Last Updated:** December 31, 2025
 
 For the latest information, visit the repository.
+
