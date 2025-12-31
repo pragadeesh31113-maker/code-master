@@ -1,0 +1,5 @@
+.env
+__pycache__
+code-sensei-client-master/node_modules
+code-sensei-server-master/__pycache__
+code-sensei-server-master/venv
